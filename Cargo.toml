@@ -1,0 +1,15 @@
+[workspace]
+members = [
+    "chip6502_core",
+    "chip6502_core_app",
+    "chip6502_harness",
+    "chip6502_bbc_app",
+    "chip6502_bbc",
+    "chip6502_bbc_ssd_extract",
+]
+resolver = "3"
+
+[workspace.package]
+edition      = "2024"
+rust-version = "1.85"   # the MSRV: cargo refuses older compilers, clearly
+license      = "Apache-2.0"

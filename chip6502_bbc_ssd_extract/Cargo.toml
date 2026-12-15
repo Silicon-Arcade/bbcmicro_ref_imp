@@ -1,0 +1,16 @@
+[package]
+name = "chip6502_bbc_ssd_extract"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+# The source is src/ssd_extract.rs (not src/main.rs), so tell Cargo
+# explicitly where the binary lives and what to name the executable.
+# Yields target/debug/ssd_extract(.exe) rather than the long crate name.
+[[bin]]
+name = "ssd_extract"
+path = "src/ssd_extract.rs"
+
+[dependencies]
+# Pure std — no external deps needed.

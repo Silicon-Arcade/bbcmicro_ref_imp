@@ -1,0 +1,39 @@
+# Build output
+/target/
+
+/chip6502_core/test_roms/
+*.bin
+*.lst
+*.a65
+# The Mode 7 font is this project's own (generated from the CC0
+# Bedstead font) and the build compiles it in: keep it.
+!/chip6502_bbc/assets/mode7_font.bin
+
+# Microchess is Peter Jennings's program and is not part of this repository.
+# Build 30 of Book 1 has you assemble it yourself; these rules keep your copy out of
+# commits. The harness tests read it from MICROCHESS_BIN.
+/microchess/
+uchess*.asm
+microchess*.bin
+
+# Acorn's ROMs (MOS 1.20, BASIC II) are not ours: readers supply their own
+# (Build 2). Ignore everything in roms/ except the project's own files.
+/chip6502_bbc/roms/*
+!/chip6502_bbc/roms/HOSTFS.ROM
+!/chip6502_bbc/roms/readme.md
+
+# Games and disk images are their authors':
+# readers supply their own disks. Ignore every per-disk folder under hostfs/
+# and any disk image or archive, wherever it is.
+/chip6502_bbc/hostfs/*/
+*.ssd
+*.dsd
+*.zip
+*.rom
+!/chip6502_bbc/roms/HOSTFS.ROM
+
+# Test output (Build 18's WAV capture)
+/chip6502_bbc/test_output/
+
+# Build 06's dump_os_disassembly output is Acorn's code: keep it local.
+os_disassembly.txt

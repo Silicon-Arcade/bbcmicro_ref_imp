@@ -1,0 +1,60 @@
+chip6502 BBC: the reference implementation for "BBC Micro Expansion Set"
+Copyright 2026 Jason Hogg
+
+This product includes software developed for the books
+"6502 Construction Set" and "BBC Micro Expansion Set"
+(https://silicon-arcade.com).
+
+The CODE in this repository is licensed under the Apache License,
+Version 2.0. See LICENSE.
+
+Separately from the License, and not as a condition of it, the author
+requests that this code not be used for training, fine-tuning, evaluation,
+benchmarking or improvement of machine learning or artificial intelligence
+models without prior written permission. See AI_POLICY.md.
+
+The TEXT of "6502 Construction Set" and "BBC Micro Expansion Set" (their
+chapters, appendices and essays) is a separate work, copyright 2026 Jason
+Hogg, all rights reserved. It is not licensed by LICENSE and no permission
+to copy or redistribute it is granted here.
+
+Included material that is not original code
+-------------------------------------------
+
+The Mode 7 character font, chip6502_bbc/assets/mode7_font.bin, is
+generated from Bedstead by Ben Harris, Simon Tatham and Marnanel Thurman,
+which its authors dedicate to the public domain under CC0 1.0. Bedstead's
+bitmaps follow the Mullard SAA5050 datasheet of July 1982.
+
+chip6502_bbc/tools/vendor/bedstead.c is Bedstead's source, by the same
+authors and under the same CC0 1.0 dedication. It is not covered by
+LICENSE; its CC0 text is in chip6502_bbc/tools/vendor/bedstead-COPYING.
+Only chip6502_bbc/tools/gen_mode7_font.py reads it, to generate
+mode7_font.bin; the emulator does not compile it.
+
+chip6502_bbc/roms/HOSTFS.ROM is this project's own ROM image, built in
+Build 15 of "BBC Micro Expansion Set", and is covered by LICENSE.
+
+Not included
+------------
+
+Acorn's ROMs, MOS 1.20 and BASIC II, are not part of this repository and
+are not licensed by it. You supply your own copies (Build 2 explains where
+they go).
+
+Games and disk images belong to their authors and are not included.
+
+Klaus Dormann's 6502 test suites (GPL-3.0) and Peter Jennings's
+Microchess are not included. The tests that use them load them from a
+path you supply at test time.
+
+If you distribute a built program
+---------------------------------
+
+Building this code compiles in third-party crates, among them four fonts
+that egui embeds through its epaint crate: Ubuntu Light (Ubuntu Font
+Licence 1.0), Hack (MIT and Bitstream Vera), Noto Emoji (SIL Open Font
+License 1.1) and egui's emoji icon font (MIT). Building and running the
+program carries no obligations. If you give a built copy to someone else,
+include those licenses' texts, and the notices of the other crates it
+compiles in, with the program.

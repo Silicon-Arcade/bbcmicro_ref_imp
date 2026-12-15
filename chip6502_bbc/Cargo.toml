@@ -1,0 +1,11 @@
+[package]
+name = "chip6502_bbc"
+version = "0.1.0"
+description = "A BBC Micro Model B emulator: bus, VIA, video chips, sound chip and HostFS, without a window"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+chip6502_core = { path = "../chip6502_core" }
+tracing             = { version = "0.1", features = ["release_max_level_debug"] }

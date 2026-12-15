@@ -1,0 +1,17 @@
+[package]
+name = "chip6502_bbc_app"
+version = "0.1.0"
+description = "A desktop window around a BBC Micro Model B emulator"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+eframe = "0.28"
+egui = "0.28"
+chip6502_bbc = { path = "../chip6502_bbc" }
+thiserror = "1"
+tracing             = { version = "0.1", features = ["release_max_level_debug"] }
+tracing-subscriber  = { version = "0.3", features = ["env-filter", "fmt"] }
+cpal    = "0.15"      # low-level cross-platform audio
+ringbuf = "0.4"       # lock-free ring buffer for producer/consumer
